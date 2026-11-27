@@ -1,0 +1,90 @@
+<svg width="760" height="44" viewBox="0 0 760 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .txt {
+      font-family: 'Fira Code', Consolas, Monaco, 'Courier New', monospace;
+      font-size: 16.5px;
+      font-weight: 600;
+      fill: #FFA800;
+    }
+
+    /* Máscaras que revelam o texto letra por letra */
+    .r1 { animation: type1 15s steps(52, end) infinite; }
+    .r2 { animation: type2 15s steps(53, end) infinite; }
+    .r3 { animation: type3 15s steps(55, end) infinite; }
+
+    /* Cursores que acompanham a digitação e piscam */
+    .c1 { animation: cur1 15s steps(52, end) infinite, blink 0.65s step-end infinite; }
+    .c2 { animation: cur2 15s steps(53, end) infinite, blink 0.65s step-end infinite; }
+    .c3 { animation: cur3 15s steps(55, end) infinite, blink 0.65s step-end infinite; }
+
+    @keyframes blink {
+      0%, 49% { fill-opacity: 1; }
+      50%, 100% { fill-opacity: 0; }
+    }
+
+    /* Frase 1 (0% a 33.3%) */
+    @keyframes type1 {
+      0%, 2% { width: 0px; }
+      14%, 27% { width: 522px; }
+      32%, 100% { width: 0px; }
+    }
+    @keyframes cur1 {
+      0%, 2% { x: 119px; opacity: 1; }
+      14%, 27% { x: 643px; opacity: 1; }
+      32% { x: 119px; opacity: 1; }
+      33.3%, 100% { x: 119px; opacity: 0; }
+    }
+
+    /* Frase 2 (33.3% a 66.6%) */
+    @keyframes type2 {
+      0%, 35% { width: 0px; }
+      47%, 60% { width: 532px; }
+      65%, 100% { width: 0px; }
+    }
+    @keyframes cur2 {
+      0%, 33.3% { opacity: 0; x: 114px; }
+      35% { opacity: 1; x: 114px; }
+      47%, 60% { opacity: 1; x: 648px; }
+      65% { opacity: 1; x: 114px; }
+      66.6%, 100% { opacity: 0; x: 114px; }
+    }
+
+    /* Frase 3 (66.6% a 100%) */
+    @keyframes type3 {
+      0%, 68% { width: 0px; }
+      80%, 93% { width: 552px; }
+      98%, 100% { width: 0px; }
+    }
+    @keyframes cur3 {
+      0%, 66.6% { opacity: 0; x: 104px; }
+      68% { opacity: 1; x: 104px; }
+      80%, 93% { opacity: 1; x: 658px; }
+      98% { opacity: 1; x: 104px; }
+      100% { opacity: 0; x: 104px; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="clip1"><rect x="119" y="6" width="0" height="32" class="r1" /></clipPath>
+    <clipPath id="clip2"><rect x="114" y="6" width="0" height="32" class="r2" /></clipPath>
+    <clipPath id="clip3"><rect x="104" y="6" width="0" height="32" class="r3" /></clipPath>
+  </defs>
+
+  
+  <g clip-path="url(#clip1)">
+    <text x="380" y="28" text-anchor="middle" class="txt">+6 Anos Construindo Sistemas Críticos e Escaláveis</text>
+  </g>
+  <rect x="119" y="11" width="2.5" height="22" fill="#FFA800" class="c1" />
+
+  
+  <g clip-path="url(#clip2)">
+    <text x="380" y="28" text-anchor="middle" class="txt">Clean Architecture • DDD • CQRS • SOLID • Event-Driven</text>
+  </g>
+  <rect x="114" y="11" width="2.5" height="22" fill="#FFA800" class="c2" />
+
+  
+  <g clip-path="url(#clip3)">
+    <text x="380" y="28" text-anchor="middle" class="txt">Base .NET &amp; Angular/Vue • Explorando Node.js, React &amp; IA</text>
+  </g>
+  <rect x="104" y="11" width="2.5" height="22" fill="#FFA800" class="c3" />
+</svg>
