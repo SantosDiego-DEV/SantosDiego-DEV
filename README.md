@@ -45,7 +45,7 @@
 
 ### 👨‍💻 Sobre mim
 
-- 🔭 **Atualmente na [Native IP](https://www.linkedin.com/in/santosdiego-dev):** Evoluindo plataformas de comunicação inteligente, telefonia IP (VoIP) e atendimento omnichannel — encarando um novo desafio de stack com **Node.js**, **React** e **Prisma**.
+- 🔭 **Atualmente na [Native IP](https://nativeip.com.br):** Evoluindo plataformas de comunicação inteligente, telefonia IP (VoIP) e atendimento omnichannel — encarando um novo desafio de stack com **Node.js**, **React** e **Prisma**.
 - 🏗️ **Base Consolidada em Engenharia:** **+6 anos de experiência** arquitetando e modernizando sistemas de missão crítica e alta disponibilidade com **.NET / C#** (do .NET Framework 4.0 ao .NET 10), **Vue 3**, **Angular**, **Azure Cloud** e **RabbitMQ**.
 - 🚀 **Co-fundador na [Q3 Soluções Digitais](https://q3dev.tech):** Desenvolvendo produtos SaaS B2B e soluções sob medida nas horas vagas ao lado de dois colegas engenheiros.
 - 🌱 **Explorando atualmente:** **IA Aplicada à Engenharia de Software** (fluxos com agentes, RAG, engenharia de prompts e desenvolvimento orientado a especificações com Claude Code e Copilot) após concluir a *Imersão IA for Devs* (Full Cycle).
