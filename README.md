@@ -1,32 +1,11 @@
 <div align="center">
 
-<!-- Banner SVG customizado na identidade visual (#05002b / #0a004b / #ffa800) -->
-<svg width="100%" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05002b"/>
-      <stop offset="60%" stop-color="#0a004b"/>
-      <stop offset="100%" stop-color="#14086b"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffa800"/>
-      <stop offset="100%" stop-color="#ff6600"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="260" rx="12" fill="url(#bg)"/>
-  <circle cx="1120" cy="40" r="140" fill="#ffa800" fill-opacity="0.06"/>
-  <circle cx="1040" cy="220" r="110" fill="#ffa800" fill-opacity="0.04"/>
-  <rect x="70" y="68" width="6" height="124" rx="3" fill="url(#accent)"/>
-  <text x="96" y="122" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="46" font-weight="700">Diego Dos Santos</text>
-  <text x="98" y="162" fill="#ffa800" font-family="Consolas, monospace" font-size="21" font-weight="600">Full Stack Software Developer & Engineer | Azure Certified (AZ-204)</text>
-  <text x="98" y="192" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16">.NET • C# • TypeScript • Vue 3 • Angular • Node.js • React • Clean Architecture</text>
-</svg>
+<img width="100%" src="./assets/banner.svg" alt="Diego Dos Santos — Full Stack Software Developer & Engineer" />
 
 <br/><br/>
 
-<!-- Animação de digitação (Typing SVG) -->
-<a href="https://github.com/SantosDiego-DEV">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFA800¢er=true&vCenter=true&width=720&lines=6%2B+Anos+Construindo+Sistemas+Criticos+e+Escalaveis;Clean+Architecture+%7C+DDD+%7C+CQRS+%7C+SOLID+%7C+Event-Driven;Base+.NET+%26+Angular%2FVue+%7C+Explorando+Node.js%2C+React+%26+IA" alt="Typing SVG" />
+<a href="[https://github.com/SantosDiego-DEV](https://github.com/SantosDiego-DEV)">
+  <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFA800¢er=true&vCenter=true&width=720&lines=6%2B+Anos+Construindo+Sistemas+Criticos+e+Escalaveis;Clean+Architecture+%7C+DDD+%7C+CQRS+%7C+SOLID+%7C+Event-Driven;Base+.NET+%26+Angular%2FVue+%7C+Explorando+Node.js%2C+React+%26+IA](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFA800¢er=true&vCenter=true&width=720&lines=6%2B+Anos+Construindo+Sistemas+Criticos+e+Escalaveis;Clean+Architecture+%7C+DDD+%7C+CQRS+%7C+SOLID+%7C+Event-Driven;Base+.NET+%26+Angular%2FVue+%7C+Explorando+Node.js%2C+React+%26+IA)" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -34,14 +13,14 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santosdiego-dev)
 [![Q3 Soluções Digitais](https://img.shields.io/badge/Q3_Solucoes_Digitais-0a004b?style=for-the-badge&logo=googlechrome&logoColor=ffa800)](https://q3dev.tech)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santos.diego9898@gmail.com)
-[![Azure Certified](https://img.shields.io/badge/Microsoft_Certified-AZ--204-0089D6?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/pt-br/credentials/)
+[![Azure Certified](https://img.shields.io/badge/Microsoft_Certified-AZ--204-0089D6?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/pt-br/users/diegodossantos-4951/credentials/a398236feb1e971)
 
 </div>
 
 ---
 
 > [!IMPORTANT]
-> **Filosofia de Engenharia:** Aplicação pragmática de **Clean Architecture**, **DDD**, **CQRS** e **SOLID** para resolver problemas reais de concorrência, alta disponibilidade e complexidade de negócio — sem *over-engineering*.
+> *"A boa arquitetura permite adiar decisões críticas."* — **Robert C. Martin (Uncle Bob)**
 
 ### 👨‍💻 Sobre mim
 
