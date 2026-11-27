@@ -4,9 +4,7 @@
 
 <br/><br/>
 
-<a href="[https://github.com/SantosDiego-DEV](https://github.com/SantosDiego-DEV)">
-  <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFA800¢er=true&vCenter=true&width=720&lines=6%2B+Anos+Construindo+Sistemas+Criticos+e+Escalaveis;Clean+Architecture+%7C+DDD+%7C+CQRS+%7C+SOLID+%7C+Event-Driven;Base+.NET+%26+Angular%2FVue+%7C+Explorando+Node.js%2C+React+%26+IA](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FFA800¢er=true&vCenter=true&width=720&lines=6%2B+Anos+Construindo+Sistemas+Criticos+e+Escalaveis;Clean+Architecture+%7C+DDD+%7C+CQRS+%7C+SOLID+%7C+Event-Driven;Base+.NET+%26+Angular%2FVue+%7C+Explorando+Node.js%2C+React+%26+IA)" alt="Typing SVG" />
-</a>
+<img src="./assets/typing.svg" alt="Animação máquina de escrever" />
 
 <br/>
 
